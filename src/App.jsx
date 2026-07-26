@@ -10,7 +10,7 @@ import UseThemeStore from "@/Stores/UseThemeStore";
 import LandingPage from '@/Pages/LandingPage';
 import Dashboard from '@/Pages/Dashboard'; 
 import NotFoundPage from '@/Pages/NotFoundPage';
-import LoginPage from '@/Pages/LoginPage';
+import Login from '@/features/Login'
 
 function App() {
     const isAuthenticated = UseAuthStore((state) => state.isAuthenticated);
@@ -22,7 +22,7 @@ function App() {
         <Router>
             <Routes>
                 <Route path='/' element={ <LandingPage /> } />
-                <Route path='/login' element={ <LoginPage /> } errorElement={<NotFoundPage />} />
+                <Route path='/login' element={ <Login /> } />
 
                 <Route 
                     path='/dashboard' 
